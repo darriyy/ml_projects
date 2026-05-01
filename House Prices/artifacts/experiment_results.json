@@ -1,0 +1,22 @@
+{
+    "timestamp": "2026-05-01T19:46:47.394478",
+    "lgbm_best_params": {
+        "learning_rate": 0.04289462115860877,
+        "num_leaves": 97,
+        "subsample": 0.6865621287244851,
+        "colsample_bytree": 0.5030713566502253,
+        "max_depth": 3,
+        "min_child_samples": 19,
+        "reg_alpha": 0.026035069301154252,
+        "reg_lambda": 2.5767643820465245e-05
+    },
+    "best_ridge_alpha": 19.306977288832496,
+    "ridge_cv_rmsle": 0.13735572752282818,
+    "ridge_val_rmsle": 0.12813104677047854,
+    "stacking_val_rmsle": 0.1277759027627323,
+    "stacking_weights": {
+        "XGBoost": 0.2655629772536836,
+        "LightGBM": 0.510409581955728,
+        "Ridge": 0.2475826458788303
+    }
+}
